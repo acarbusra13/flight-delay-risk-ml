@@ -1,4 +1,4 @@
-# THY Take-Off Flight Delay ML
+#Flight Delay ML
 
 A machine learning and root-cause analysis project designed to classify flight delay risks and prioritize delay causes for operational decision support.
 
