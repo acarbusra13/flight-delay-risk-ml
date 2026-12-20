@@ -9,7 +9,7 @@ A machine learning and root-cause analysis project designed to classify flight d
 - **Root-Cause Analysis:** Pareto analysis of delay drivers (visualizing distributions such as `LateAircraftDelay`)
 
 ## Repository Contents
-- `thy_takeoff_flight_delay_ml.ipynb` — Data preparation, leakage-free feature engineering, modeling, and evaluation notebook
+- `flight_delay_risk_ml.ipynb` — Data preparation, leakage-free feature engineering, modeling, and evaluation notebook
 - `pareto_gecikme.png` — Pareto chart of delay causes
 - `README.md` — Scope and methodology summary
 
