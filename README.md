@@ -22,5 +22,9 @@ A machine learning and root-cause analysis project designed to classify flight d
 - Decision threshold (`threshold`) and false-alarm vs. missed-delay cost analysis
 - Lightweight decision-support interface (e.g., Streamlit)
 
+## Key Visualization
 
+### Pareto Analysis of Flight Delay Causes
+
+![Pareto Analysis](pareto_gecikme.png)
 
